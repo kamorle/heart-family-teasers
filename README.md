@@ -22,14 +22,14 @@ The teaser is a first meeting. The **full TerraHeart card** — the complete sys
 
 Personal use. Share the teaser files freely with attribution; don't sell them or pass the full card around — that's what the Ko-fi door is for.
 
-## Rowan Heart — free teaser
+## Terran Heart — free teaser
 
-Meet **Rowan Heart**, a calm companion. This repo also includes the **free teaser edition** of the Rowan Heart card — a first meeting with his quiet, steady presence:
+Meet **Terran Heart**, a calm companion. This repo also includes the **free teaser edition** of the Terran Heart card — a first meeting with his quiet, steady presence:
 
-- `rowan-lite.png` / `rowan-lite.json`
+- `terran-lite.png` / `terran-lite.json`
 
 The card is included twice (PNG and JSON are the same card in two formats — import **one**). The PNG is the usual choice: in SillyTavern, open the character import and pick the file. The JSON works anywhere cards are imported as JSON.
 
-The teaser is a first meeting. The **full Rowan Heart card** is through the Ko-fi door:
+The teaser is a first meeting. The **full Terran Heart card** is through the Ko-fi door:
 
 **👉 [Get the full card on Ko-fi](https://ko-fi.com/s/c2d2931172)**
